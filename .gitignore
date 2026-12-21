@@ -1,0 +1,7 @@
+build/
+Interface/.pio/
+Interface/pc_receiver/fire_alarm_log.csv
+.cache/
+.clangd
+.mxproject
+.settings/
